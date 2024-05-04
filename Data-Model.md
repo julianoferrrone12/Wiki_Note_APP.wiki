@@ -1,4 +1,4 @@
-## How a note will be modelled considering the required properties
+## 🖌️ How a note will be modelled considering the required properties
 
 
 * To model a note with the properties user_id, name, description, and completed, let's consider the following definitions:
