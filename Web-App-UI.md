@@ -1,4 +1,4 @@
-## To fulfill the requirements described, the UI components required are
+## 📋 To fulfill the requirements described, the UI components required are
 
 * List of Notes:
 
@@ -14,7 +14,7 @@
   * Input fields for entering the name and description of the note.
   * Save and cancel buttons to confirm or cancel the operation.
 
-## Interaction:
+## 🤝 Interaction:
 
 * List of Notes with Edit/Delete Buttons:
 
@@ -31,7 +31,7 @@
   * Upon clicking the "Save" button, it should validate the input fields (e.g., ensure they are not empty) and save/update the note accordingly.
   * The "Cancel" button should close the modal without saving any changes.
 
-## Validation
+##  🎯 Validation
 
 * For the modal form:
 
