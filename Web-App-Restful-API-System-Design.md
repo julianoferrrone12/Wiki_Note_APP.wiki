@@ -5,7 +5,7 @@ We are not asking for a prototype solution, descriptions, diagrams and pseudo co
 
 ### Acceptance Criteria
 
-* the note app runs in a client browser
+* The note app runs in a client browser
 * User enters a block of text
 * Save button saves the note
 * User can see a list of saved notes
@@ -17,6 +17,6 @@ We are not asking for a prototype solution, descriptions, diagrams and pseudo co
 ### Assumptions
 
 * The user must be logged in to use the note app
-* login is required for the user to view their saved notes
-* login is required for the user to save a new note
+* Login is required for the user to view their saved notes
+* Login is required for the user to save a new note
 * The web app maintains a user session
