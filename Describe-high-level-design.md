@@ -1,6 +1,6 @@
 The high-level design of the note-taking web application comprises three main components: User Interface (UI), Web Server, and Database. Let's delve into each and their logical interactions:
 
-## User Interface (UI)
+## 🖥️ User Interface (UI)
 
 * This layer is responsible for providing an interface through which users can interact to create, view, and delete notes.
 
@@ -18,7 +18,7 @@ The high-level design of the note-taking web application comprises three main co
   * User can click on a note to view its full content.
   * User can click the "Delete" button to remove a note.
 
-## Web Server
+## 🌐 Web Server
 
 * The web server is responsible for managing requests and responses between the client (user's browser) and the database.
 
@@ -32,7 +32,7 @@ The high-level design of the note-taking web application comprises three main co
   * Authenticating the user to ensure they have permission for the requested operation.
   * Handling corresponding database operations (e.g., inserting a new note, fetching user's notes, deleting a note), and returning appropriate responses.
 
-## Database
+## 🗄️ Database
 
 * The database stores all user notes, associated with their respective accounts.
 
