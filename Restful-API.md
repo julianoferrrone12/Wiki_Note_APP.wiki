@@ -10,14 +10,14 @@
 
 * The URLs for the note resources are:
 
-  * 🛒 Get all notes: GET /items
-  * 🎨 Create a new note: POST /item/store
-  * 🔄 Update an existing note: PUT /item/{id}
-  * 🗑️ Delete an existing note: DELETE /item/{id}
+  * Get all notes: GET /items
+  * Create a new note: POST /item/store
+  * Update an existing note: PUT /item/{id}
+  * Delete an existing note: DELETE /item/{id}
 
 * The corresponding HTTP verbs to expose the actions are:
 
-  * 🛒 GET for retrieving notes
-  * 🎨 POST for creating a new note
-  * 📤 PUT for updating an existing note
-  * 🗑️ DELETE for deleting an existing note
+  * GET for retrieving notes
+  * POST for creating a new note
+  * PUT for updating an existing note
+  * DELETE for deleting an existing note
