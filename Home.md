@@ -3,7 +3,7 @@ Consider a simple note web app, where a user can write a note, save a note, view
 saved so that they are available via any web-capable device.
 We are not asking for a prototype solution, descriptions, diagrams and pseudo code would be ideal.
 
-### Acceptance Criteria
+### ✅ Acceptance Criteria
 
 * The note app runs in a client browser
 * User enters a block of text
