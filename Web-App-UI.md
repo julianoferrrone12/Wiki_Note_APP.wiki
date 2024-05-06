@@ -39,3 +39,12 @@
   * Description field can be optional or required based on your application's requirements.
   * Any additional validation based on specific constraints (e.g., character limits, special characters allowed) should also be implemented as needed.
   * Ensuring proper validation will enhance user experience and prevent issues such as saving incomplete or invalid notes
+
+## 🖋️ Wireframe Design
+
+To realise the wireframe design, Miro, a Realtime Board, was used to connect the application's components using the screens developed in the prototype. Below is a link to access the Wireframe via Miro for better visualisation: https://miro.com/app/board/uXjVKLknREw=/?share_link_id=830560423950
+
+![image](https://github.com/julianoferrrone12/Wiki_Note_APP/assets/62573072/f4c0c00a-460d-49b1-97bc-f4d43ce38fef)
+
+
+
