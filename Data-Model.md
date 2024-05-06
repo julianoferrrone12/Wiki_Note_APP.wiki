@@ -7,3 +7,5 @@
   * name (Name): The title or name of the note.
   * description (Description): An optional description providing further information about the note.
   * completed (Completed): Indicates whether the note has been marked as completed or not.
+
+![image](https://github.com/julianoferrrone12/Wiki_Note_APP/assets/62573072/0774da05-7232-43f2-ae39-8f1fc19bacda)
